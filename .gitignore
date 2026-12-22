@@ -1,0 +1,10 @@
+build*/
+bin/
+/tests/
+/docs/
+/experiments/
+/baselines/
+
+.DS_Store
+
+/.archive/
